@@ -1,1 +1,2 @@
 il personaggio corre e salta
+e talvolta spara ai nemici.
